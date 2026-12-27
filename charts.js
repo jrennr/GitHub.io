@@ -115,3 +115,7 @@ sampleData.then((data) => {
 function optionChanged(newSample) {
   buildCharts(newSample);
 }
+
+d3.select('#selDataset').on('change', function () {
+  optionChanged(this.value);
+});
